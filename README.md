@@ -1,6 +1,9 @@
 # GCP Quota & Billing Report
 
-Shell script that uses Google Cloud CLI and Cloud Billing API to create a report with **enabled billable services** across all billing-enabled GCP projects, showing quotas, SKUs, and how many quota units your target daily budget buys.
+What could each of my Google Cloud projects cost me if something runs away? This shell script uses the gcloud CLI and
+the Cloud Billing API to list the **enabled billable services** in every billing-enabled project, with their quotas,
+SKUs, and how many quota units a daily budget you choose buys. It writes the result to the terminal and to
+`billing-report.md`.
 
 ## Requirements
 
@@ -78,3 +81,7 @@ To refetch: delete the cache folder (`rm -rf .cache/`).
 ## Execution Cost
 
 **Free.** The Cloud Billing API is free for read operations (catalog, SKUs). gcloud quota commands use the Service Usage API, which does not charge for metadata reads.
+
+## License
+
+MIT
